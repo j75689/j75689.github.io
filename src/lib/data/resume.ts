@@ -44,6 +44,10 @@ export const resume: Resume = {
 				'Grafana',
 				'EFK Stack'
 			]
+		},
+		{
+			name: 'Spoken Languages',
+			tags: ['Mandarin Chinese (native)', 'English (professional working proficiency)']
 		}
 	],
 	projects: [
@@ -176,14 +180,15 @@ export const resume: Resume = {
 			dates: 'June 2025 – Present',
 			location: 'Global Remote',
 			highlights: [
-				'Building an agent management platform: multi-agent collaboration, tool calling, human-in-the-loop approvals, and scheduled pipelines.',
+				'Built and open-sourced CueFlow, a self-hosted agent ops console with tool approval gates, MCP/ACP integration, and scheduled pipelines.',
 				'Designed a zero-ops serverless architecture with retries and async processing.',
 				'Integrated LLM-driven document synthesis and developer automation workflows.'
 			],
 			details: [
-				'Designed a low-cost, self-healing serverless architecture on GCP (Cloud Run, Firestore) and Cloudflare (Workers, R2) with scheduled jobs, exponential-backoff retries, and no servers to maintain.',
-				'Building an agent management platform (in development, not yet launched): multi-agent collaboration, tool calling, human-in-the-loop approvals, and scheduled pipelines.',
-				'Built CLI tooling and workflows that use LLM APIs and coding agents (primarily ClaudeCode) to distill technical documentation and speed up feature delivery.',
+				'Designed a low-cost, self-healing serverless architecture on GCP and Cloudflare with scheduled jobs, exponential-backoff retries, and no servers to maintain.',
+				'Built and open-sourced CueFlow (Apache-2.0; Go, Next.js), a self-hosted agent ops console where AI agents work tasks on a kanban board, with tool approval gates, MCP/ACP runtime integration, and scheduled pipelines.',
+				'Use CueFlow day to day to run my own development workflow and social posts (Instagram, Threads).',
+				'Built CLI tooling and workflows that use LLM APIs and coding agents (primarily Claude Code) to distill technical documentation and speed up feature delivery.',
 				'Built anyship, a single-binary Go CLI (zero state files) that standardizes deployment across cloud platforms.'
 			]
 		},

@@ -24,6 +24,7 @@ Over 8 years of software engineering experience specializing in blockchain core 
 | **Blockchain & Protocol** | BNB Smart Chain (BSC), EVM, opBNB, Cosmos-SDK, CometBFT, Reth, Geth |
 | **Backend & Systems** | Microservices, go-kit, gRPC, API, Saga Pattern, Kafka, MySQL, Redis |
 | **Infrastructure & Observability** | AWS (ECS, Aurora, CloudHSM), Kubernetes (GKE), Terraform, Docker, CI/CD, ArgoCD, GitHub Action, Prometheus, Grafana, EFK Stack |
+| **Spoken Languages** | Mandarin Chinese (native), English (professional working proficiency) |
 
 ---
 
@@ -54,9 +55,10 @@ Over 8 years of software engineering experience specializing in blockchain core 
 ### Independent | Senior Systems Engineer (Dataflow & Automation)
 *June 2025 – Present | Global Remote*
 
-- Designed a low-cost, self-healing serverless architecture on GCP (Cloud Run, Firestore) and Cloudflare (Workers, R2) with scheduled jobs, exponential-backoff retries, and no servers to maintain.
-- Building an agent management platform (in development, not yet launched): multi-agent collaboration, tool calling, human-in-the-loop approvals, and scheduled pipelines.
-- Built CLI tooling and workflows that use LLM APIs and coding agents (primarily ClaudeCode) to distill technical documentation and speed up feature delivery.
+- Designed a low-cost, self-healing serverless architecture on GCP and Cloudflare with scheduled jobs, exponential-backoff retries, and no servers to maintain.
+- Built and open-sourced CueFlow (Apache-2.0; Go, Next.js), a self-hosted agent ops console where AI agents work tasks on a kanban board, with tool approval gates, MCP/ACP runtime integration, and scheduled pipelines.
+- Use CueFlow day to day to run my own development workflow and social posts (Instagram, Threads).
+- Built CLI tooling and workflows that use LLM APIs and coding agents (primarily Claude Code) to distill technical documentation and speed up feature delivery.
 - Built anyship, a single-binary Go CLI (zero state files) that standardizes deployment across cloud platforms.
 
 ### [BNB Chain](https://github.com/bnb-chain) | Senior Blockchain Developer
